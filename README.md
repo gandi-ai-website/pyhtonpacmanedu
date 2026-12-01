@@ -1,10 +1,11 @@
-# Kode Pac-Man
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/20761033-edc2-4755-b9f8-997d50c9a8c8" /># Kode Pac-Man
 
 Game edukasi untuk belajar dasar pemrograman Python sambil bermain Pac-Man.
 Pemain menulis kode (`maju()`, `kiri()`, `kanan()`, `if`/`else`, dan sebagainya) untuk menggerakkan Pac-Man melewati 10 level, dari jalan lurus sampai spiral boss.
 Tersedia juga mode Pac-Man klasik yang bisa dimainkan langsung.
 
-**Demo:** https://USERNAME.github.io/NAMA-REPO/
+**Demo:** https://ganditecma.pythonanywhere.com/
+
 
 ## Fitur
 - 10 level bertahap: pemula, penjelajah, penakluk
