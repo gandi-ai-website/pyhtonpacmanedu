@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kode Pac-Man</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section id="intro" role="dialog" aria-modal="true" aria-label="Selamat datang">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="box">
+    <div class='hs'><span>1UP</span><span>HIGH SCORE</span><span>10 LEVEL</span></div>
+    <div class='mas'><svg class='pac' viewBox='0 0 200 200'><defs><radialGradient id='pg1' cx='36%' cy='30%' r='80%'><stop offset='0' stop-color='#fff9b0'/><stop offset='.4' stop-color='#ffe600'/><stop offset='1' stop-color='#ff9d00'/></radialGradient></defs><path fill='url(#pg1)' stroke='#fff' stroke-width='3' d='M100 100 L175.4 47.2 A92 92 0 1 0 175.4 152.8 Z'><animate attributeName='d' dur='.55s' repeatCount='indefinite' values='M100 100 L175.4 47.2 A92 92 0 1 0 175.4 152.8 Z;M100 100 L191.9 95.2 A92 92 0 1 0 191.9 104.8 Z;M100 100 L175.4 47.2 A92 92 0 1 0 175.4 152.8 Z'/></path><path d='M80 32 L124 44' stroke='#7a3b00' stroke-width='7' stroke-linecap='round'/><ellipse class='bl' cx='106' cy='60' rx='20' ry='25' fill='#fff' stroke='#7a3b00' stroke-width='3'/><ellipse class='bl' cx='113' cy='64' rx='11' ry='16' fill='#12082e'/><circle class='bl' cx='118' cy='55' r='5' fill='#fff'/><circle class='bl' cx='108' cy='74' r='2.4' fill='#fff'/></svg><svg class='gx g1' viewBox='0 0 16 16'><path d='M1 16V7a7 7 0 0 1 14 0v9l-2.3-2-2.4 2-2.3-2-2.3 2-2.4-2z' fill='#ff2d3d'/><ellipse class='bl' style='animation-delay:-0s' cx='5.3' cy='7' rx='2.2' ry='2.8' fill='#fff'/><ellipse class='bl' style='animation-delay:-0s' cx='10.7' cy='7' rx='2.2' ry='2.8' fill='#fff'/><ellipse class='bl' style='animation-delay:-0s' cx='6.3' cy='7.8' rx='1.2' ry='1.7' fill='#1a2cff'/><ellipse class='bl' style='animation-delay:-0s' cx='11.7' cy='7.8' rx='1.2' ry='1.7' fill='#1a2cff'/></svg><svg class='gx g2' viewBox='0 0 16 16'><path d='M1 16V7a7 7 0 0 1 14 0v9l-2.3-2-2.4 2-2.3-2-2.3 2-2.4-2z' fill='#ff8fe0'/><ellipse class='bl' style='animation-delay:-1.1s' cx='5.3' cy='7' rx='2.2' ry='2.8' fill='#fff'/><ellipse class='bl' style='animation-delay:-1.1s' cx='10.7' cy='7' rx='2.2' ry='2.8' fill='#fff'/><ellipse class='bl' style='animation-delay:-1.1s' cx='4.3' cy='7.8' rx='1.2' ry='1.7' fill='#1a2cff'/><ellipse class='bl' style='animation-delay:-1.1s' cx='9.7' cy='7.8' rx='1.2' ry='1.7' fill='#1a2cff'/></svg><svg class='gx g3' viewBox='0 0 16 16'><path d='M1 16V7a7 7 0 0 1 14 0v9l-2.3-2-2.4 2-2.3-2-2.3 2-2.4-2z' fill='#27e6ff'/><ellipse class='bl' style='animation-delay:-2.2s' cx='5.3' cy='7' rx='2.2' ry='2.8' fill='#fff'/><ellipse class='bl' style='animation-delay:-2.2s' cx='10.7' cy='7' rx='2.2' ry='2.8' fill='#fff'/><ellipse class='bl' style='animation-delay:-2.2s' cx='6.3' cy='6.2' rx='1.2' ry='1.7' fill='#1a2cff'/><ellipse class='bl' style='animation-delay:-2.2s' cx='11.7' cy='6.2' rx='1.2' ry='1.7' fill='#1a2cff'/></svg><svg class='gx g4' viewBox='0 0 16 16'><path d='M1 16V7a7 7 0 0 1 14 0v9l-2.3-2-2.4 2-2.3-2-2.3 2-2.4-2z' fill='#ffa43a'/><ellipse class='bl' style='animation-delay:-3s' cx='5.3' cy='7' rx='2.2' ry='2.8' fill='#fff'/><ellipse class='bl' style='animation-delay:-3s' cx='10.7' cy='7' rx='2.2' ry='2.8' fill='#fff'/><ellipse class='bl' style='animation-delay:-3s' cx='4.3' cy='6.2' rx='1.2' ry='1.7' fill='#1a2cff'/><ellipse class='bl' style='animation-delay:-3s' cx='9.7' cy='6.2' rx='1.2' ry='1.7' fill='#1a2cff'/></svg></div>
+    <p class="wl">WELCOME TO</p>
+    <h2 class="nm">MR. GANDI</h2>
+    <p class="sc">CODING SCHOOL</p>
+    <p class="tg">Belajar Python sambil main game Pac-Man yang seru. Siap jadi jagoan kode?</p>
+    <button id="ok" type="button">OK, MULAI!</button>
+  </div>
+  <div class="chase" aria-hidden="true"><i class="pm"></i></div>
+<div class='lp'>
+  <div class='tick' id='tick' aria-hidden='true'></div>
+  <section class='sec'><h3>KENAPA SERU?</h3><div class='cd'>
+    <article><b>🎮</b><h4>10 Level</h4><p>Dari jalan lurus sampai spiral boss.</p></article>
+    <article><b>🐍</b><h4>Kode Python</h4><p>Ketik sungguhan, hasilnya langsung terlihat.</p></article>
+    <article><b>👾</b><h4>Hantu Lucu</h4><p>Hindari mereka dengan if dan else.</p></article>
+    <article><b>📱</b><h4>Main di HP</h4><p>Tombol pintas bikin ngetik kode mudah.</p></article>
+  </div></section>
+  <section class='sec'><h3>PETA PETUALANGAN</h3><div class='map' id='map'></div><p class='cap'>Level 1 sampai 3 pemula, 4 sampai 7 penjelajah, 8 sampai 10 penakluk.</p></section>
+  <section class='sec'><h3>PAHLAWAN DAN MUSUH</h3><div class='cd' id='chars'></div></section>
+  <section class='sec'><h3>GAME DEVELOPER</h3><div class='dev'><span class='av'>G</span><div><b>Gandi Kadarisman, S.Kom</b><p>Pendiri dan pengajar Mr. Gandi Coding School. Membuat belajar logika pemrograman terasa seperti bermain game.</p></div></div></section>
+  <section class='sec'><button id='ok2' class='big' type='button'>MULAI PETUALANGAN!</button><p class='cap'>Mr. Gandi Coding School</p></section>
+</div>
+</section>
+<main>
+  <div class='top'><h1>KODE PAC-MAN</h1><button id='mn' type='button'>Menu</button><button id='ex' type='button'>Keluar</button></div>
+  <div class="lv" id="lv" aria-label="Pilih level"></div>
+  <div class="goal"><b id="tt"></b><div id="gl"></div></div>
+  <canvas id="cv" aria-label="Papan permainan"></canvas>
+  <div class="snip" id="sn"></div>
+  <textarea id="ta" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" aria-label="Tulis kode Python"></textarea>
+  <div class="row"><button id="go">Jalankan</button><button id="rs">Ulang</button><button id="hint">Petunjuk</button><button id="nx" type="button" hidden>Lanjut</button></div>
+  <div id="msg" role="status">Tulis kode, lalu tekan Jalankan.</div>
+  <div class="ref">Perintah: <code>maju(n)</code>, <code>kiri()</code>, <code>kanan()</code>, <code>depan_bebas()</code>, <code>kanan_bebas()</code>, <code>kiri_bebas()</code> (True jika kotak di arah itu kosong), <code>print(x)</code>. Pac-Man mulai menghadap kanan.</div>
+  <div class='ref'>Dibuat oleh <b>Gandi Kadarisman, S.Kom</b></div>
+</main>
+<section id='pg' hidden aria-label='Pac-Man'>
+ <div class='pb'><button id='pm' type='button'>&#9776; Menu</button><button id='pgy' type='button'>Gyro: mati</button><button id='pfs' type='button'>Penuh</button><button id='pex' type='button'>Keluar</button></div>
+ <iframe id='pf' title='Pac-Man' allow='accelerometer; gyroscope; fullscreen; autoplay' allowfullscreen></iframe>
+ <div id='tilt' hidden><i></i></div>
+ <div id='pmenu' hidden><h2>MENU</h2><button id='pr' type='button'>LANJUTKAN</button><button id='pc' type='button'>KALIBRASI GYRO</button><label>Kepekaan gyro<input id='sens' type='range' min='6' max='30' value='14'></label><button id='pmn' type='button'>MENU UTAMA</button><button id='px' type='button' class='x'>KELUAR</button></div>
+</section>
+<script src="js/script.js"></script>
+</body>
+</html>

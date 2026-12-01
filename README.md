@@ -1,2 +1,37 @@
-# pyhtonpacmanedu
-GANDI EDU is an interactive educational game website inspired by classic Pac-Man gameplay, designed to introduce Python programming fundamentals, computational thinking, and problem-solving through fun, game-based learning experiences.
+# Kode Pac-Man
+
+Game edukasi untuk belajar dasar pemrograman Python sambil bermain Pac-Man.
+Pemain menulis kode (`maju()`, `kiri()`, `kanan()`, `if`/`else`, dan sebagainya) untuk menggerakkan Pac-Man melewati 10 level, dari jalan lurus sampai spiral boss.
+Tersedia juga mode Pac-Man klasik yang bisa dimainkan langsung.
+
+**Demo:** https://USERNAME.github.io/NAMA-REPO/
+
+## Fitur
+- 10 level bertahap: pemula, penjelajah, penakluk
+- Editor kode Python sederhana dengan hasil langsung terlihat
+- Mode Pac-Man klasik dengan kontrol keyboard, geser layar, tombol arah, dan gyro
+- Progres level tersimpan di browser (`localStorage`)
+- Responsif untuk desktop dan ponsel
+
+## Teknologi
+HTML, CSS, dan JavaScript murni (tanpa framework atau library).
+
+## Struktur proyek
+```
+.
+├── index.html       # kerangka halaman utama
+├── css/style.css    # gaya tampilan
+├── js/script.js     # logika level, interpreter kode, dan kontrol
+├── pacman.html      # game Pac-Man klasik (dimuat lewat iframe)
+└── README.md
+```
+
+## Menjalankan secara lokal
+Buka `index.html` di browser, atau jalankan server lokal:
+```bash
+python3 -m http.server 8000
+```
+lalu buka http://localhost:8000.
+
+## Pembuat
+Gandi Kadarisman, S.Kom, Mr. Gandi Coding School.
